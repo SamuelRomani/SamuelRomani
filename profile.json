@@ -13,7 +13,13 @@
       "repo": "graduo",
       "title": "Graduo",
       "status": "construindo",
-      "stack": "React · Supabase"
+      "stack": "React · Supabase",
+      "description": "Gestão para academias de jiu-jitsu, do check-in à faixa preta. Alunos, turmas, mensalidades e graduações, em português e inglês.",
+      "language": {
+        "name": "TypeScript",
+        "color": "#3178c6"
+      },
+      "link": "https://bjj-sistema.vercel.app"
     },
     {
       "repo": "plantao-de-editais",

@@ -12,16 +12,8 @@ Os projetos que mais curto são os que alguém usa de verdade. O [Plantão de Ed
 ## O que estou construindo
 
 <p>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-graduo-dark.svg"><img src="assets/project-graduo-light.svg" alt="Graduo" width="400"></picture>
+  <a href="https://bjj-sistema.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-graduo-dark.svg"><img src="assets/project-graduo-light.svg" alt="Graduo" width="400"></picture></a>
   <a href="https://samuelromani.github.io/plantao-de-editais/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-plantao-de-editais-dark.svg"><img src="assets/project-plantao-de-editais-light.svg" alt="Plantão de Editais" width="400"></picture></a>
-</p>
-<p>
-  <a href="https://samuelromani.github.io/hipertrofia/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-hipertrofia-dark.svg"><img src="assets/project-hipertrofia-light.svg" alt="Busca Hipertrofia.org" width="400"></picture></a>
-  <a href="https://github.com/SamuelRomani/photo-editing-bot"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-photo-editing-bot-dark.svg"><img src="assets/project-photo-editing-bot-light.svg" alt="Photo Editing Bot" width="400"></picture></a>
-</p>
-<p>
-  <a href="https://github.com/SamuelRomani/sistema-gestao-dev"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-sistema-gestao-dev-dark.svg"><img src="assets/project-sistema-gestao-dev-light.svg" alt="Gestão de Devs" width="400"></picture></a>
-  <a href="https://github.com/SamuelRomani/cine-agenda-bot"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-cine-agenda-bot-dark.svg"><img src="assets/project-cine-agenda-bot-light.svg" alt="Cine Agenda Bot" width="400"></picture></a>
 </p>
 
 ## Em números

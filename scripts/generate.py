@@ -42,17 +42,22 @@ def main():
     data = fetch(cfg["login"], token, set(cfg.get("ignore_languages", [])))
     ASSETS.mkdir(exist_ok=True)
 
+    # Projetos de repositórios arquivados saem do perfil.
+    projects = [p for p in cfg["projects"] if p["repo"] not in data["archived"]]
+    for old in ASSETS.glob("project-*.svg"):
+        old.unlink()
+
     project_cells = []
     for theme, t in THEMES.items():
         write("header", theme, header.render(cfg, t))
         write("stats", theme, cards.stats(data, t))
         write("languages", theme, cards.languages(data, t))
         write("contributions-3d", theme, contrib3d.render(data, t))
-        for p in cfg["projects"]:
+        for p in projects:
             repo = data["repos"].get(p["repo"]) or {"name": p["repo"]}
             write(f"project-{p['repo']}", theme, cards.project(p, repo, t))
 
-    for p in cfg["projects"]:
+    for p in projects:
         repo = data["repos"].get(p["repo"]) or {}
         link = p.get("link") or repo.get("homepageUrl") or (None if repo.get("isPrivate") else repo.get("url"))
         title = p.get("title") or p["repo"]

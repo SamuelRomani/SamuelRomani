@@ -44,7 +44,8 @@ def stats(d, t):
     body = f"""  <text x="28" y="40" font-family="{FONT}" font-size="17" font-weight="700" fill="{t['accent']}" class="in">Números do GitHub</text>
 """
     if d["private_repo_count"]:
-        body += f'  <text x="{w - 28}" y="40" text-anchor="end" font-family="{MONO}" font-size="11" fill="{t["muted"]}" class="in">inclui privados</text>\n' + "\n".join(rows)
+        body += f'  <text x="{w - 28}" y="40" text-anchor="end" font-family="{MONO}" font-size="11" fill="{t["muted"]}" class="in">inclui privados</text>\n'
+    body += "\n".join(rows)
     return _frame(w, h, t, body, "Estatísticas do GitHub")
 
 

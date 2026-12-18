@@ -98,7 +98,8 @@ def fetch(login, token, ignore_languages=()):
         total_commits += y["user"]["contributionsCollection"]["totalCommitContributions"]
         start = end
 
-    repos = user["repositories"]["nodes"]
+    # Repositórios arquivados ficam fora das contas, das linguagens e dos cards.
+    repos = [r for r in user["repositories"]["nodes"] if not r["isArchived"]]
     lang_size, lang_color = Counter(), {}
     for r in repos:
         for e in r["languages"]["edges"]:
@@ -125,10 +126,11 @@ def fetch(login, token, ignore_languages=()):
         "issues_year": cc["totalIssueContributions"],
         "private_year": cc["restrictedContributionsCount"],
         "commits_total": total_commits,
-        "repo_count": user["repositories"]["totalCount"],
+        "repo_count": len(repos),
         "private_repo_count": sum(r["isPrivate"] for r in repos),
         "stars": sum(r["stargazerCount"] for r in repos),
         "repos": {r["name"]: r for r in repos},
+        "archived": {r["name"] for r in user["repositories"]["nodes"] if r["isArchived"]},
         "languages": languages,
         "weeks": cc["contributionCalendar"]["weeks"],
         "days": days,
