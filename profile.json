@@ -1,0 +1,50 @@
+{
+  "login": "SamuelRomani",
+  "name": "Samuel Romani",
+  "role": "11 anos em tecnologia · ferramentas, bots e automações",
+  "taglines": [
+    "transformo problema do dia a dia em ferramenta",
+    "bots, scrapers e painéis que alguém usa",
+    "agora: Graduo, gestão para academias de BJJ"
+  ],
+  "ignore_languages": [],
+  "projects": [
+    {
+      "repo": "graduo",
+      "title": "Graduo",
+      "status": "construindo",
+      "stack": "React · Supabase"
+    },
+    {
+      "repo": "plantao-de-editais",
+      "title": "Plantão de Editais",
+      "status": "no-ar",
+      "link": "https://samuelromani.github.io/plantao-de-editais/",
+      "stack": "Actions · Telegram"
+    },
+    {
+      "repo": "hipertrofia",
+      "title": "Busca Hipertrofia.org",
+      "status": "no-ar",
+      "stack": "Actions · Pages"
+    },
+    {
+      "repo": "photo-editing-bot",
+      "title": "Photo Editing Bot",
+      "status": "estavel",
+      "stack": "Pillow · OpenCV"
+    },
+    {
+      "repo": "sistema-gestao-dev",
+      "title": "Gestão de Devs",
+      "status": "estavel",
+      "stack": "Flask"
+    },
+    {
+      "repo": "cine-agenda-bot",
+      "title": "Cine Agenda Bot",
+      "status": "estavel",
+      "stack": "Python · Telegram"
+    }
+  ]
+}
