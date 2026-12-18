@@ -1,11 +1,11 @@
 {
   "login": "SamuelRomani",
   "name": "Samuel Romani",
-  "role": "11 anos em tecnologia · ferramentas, bots e automações",
+  "role": "Criador · 11 anos em tecnologia · Canoas/RS",
   "taglines": [
-    "transformo problema do dia a dia em ferramenta",
-    "bots, scrapers e painéis que alguém usa",
-    "agora: Graduo, gestão para academias de BJJ"
+    "crio projetos com propósito",
+    "ferramentas para problemas reais",
+    "aberto a compartilhar e ajudar"
   ],
   "ignore_languages": [],
   "projects": [
@@ -19,7 +19,7 @@
         "name": "TypeScript",
         "color": "#3178c6"
       },
-      "link": "https://bjj-sistema.vercel.app"
+      "link": "https://graduo.vercel.app/inicio"
     },
     {
       "repo": "plantao-de-editais",

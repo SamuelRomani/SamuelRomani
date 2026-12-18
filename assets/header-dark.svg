@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="240" viewBox="0 0 1000 240" role="img" aria-label="Samuel Romani: 11 anos em tecnologia · ferramentas, bots e automações">
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="240" viewBox="0 0 1000 240" role="img" aria-label="Samuel Romani: Criador · 11 anos em tecnologia · Canoas/RS">
   <title>Samuel Romani</title>
   <style>
     .fade { opacity: 0; animation: fadeUp .9s ease-out forwards; }
@@ -37,31 +37,31 @@
     <text x="61" y="116" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="50" font-weight="700" fill="#e6edf3">Samuel Romani</text>
   </g>
   <g class="fade d3">
-    <text x="64" y="142" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="17" fill="#8b98b0">11 anos em tecnologia · ferramentas, bots e automações</text>
+    <text x="64" y="142" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="17" fill="#8b98b0">Criador · 11 anos em tecnologia · Canoas/RS</text>
     <text x="64" y="178" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, 'Courier New', monospace" font-size="19" font-weight="700" fill="#fbbf24">&gt;</text>
     
     <clipPath id="type0"><rect x="86" y="156" height="30" width="0">
-      <animate attributeName="width" dur="13.5s" repeatCount="indefinite" keyTimes="0.0000;0.1333;0.2833;0.3167;1.0000" values="0.0;528.4;528.4;0.0;0.0" calcMode="linear"/>
+      <animate attributeName="width" dur="13.5s" repeatCount="indefinite" keyTimes="0.0000;0.1333;0.2833;0.3167;1.0000" values="0.0;311.8;311.8;0.0;0.0" calcMode="linear"/>
     </rect></clipPath>
-    <text x="86" y="178" clip-path="url(#type0)" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, 'Courier New', monospace" font-size="19" fill="#e6edf3">transformo problema do dia a dia em ferramenta</text>
+    <text x="86" y="178" clip-path="url(#type0)" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, 'Courier New', monospace" font-size="19" fill="#e6edf3">crio projetos com propósito</text>
     <rect y="161" width="10" height="21" fill="#5eead4" opacity="0">
-      <animate attributeName="x" dur="13.5s" repeatCount="indefinite" keyTimes="0.0000;0.1333;0.2833;0.3167;1.0000" values="86.0;614.4;614.4;86.0;86.0"/>
+      <animate attributeName="x" dur="13.5s" repeatCount="indefinite" keyTimes="0.0000;0.1333;0.2833;0.3167;1.0000" values="86.0;397.8;397.8;86.0;86.0"/>
       <animate attributeName="opacity" dur="13.5s" repeatCount="indefinite" keyTimes="0.0000;0.1333;0.2833;0.3167;1.0000" values="1;1;1;0;0" calcMode="discrete"/>
     </rect>
     <clipPath id="type1"><rect x="86" y="156" height="30" width="0">
-      <animate attributeName="width" dur="13.5s" repeatCount="indefinite" keyTimes="0.0000;0.3333;0.4667;0.6167;0.6500;1.0000" values="0.0;0.0;448.6;448.6;0.0;0.0" calcMode="linear"/>
+      <animate attributeName="width" dur="13.5s" repeatCount="indefinite" keyTimes="0.0000;0.3333;0.4667;0.6167;0.6500;1.0000" values="0.0;0.0;368.8;368.8;0.0;0.0" calcMode="linear"/>
     </rect></clipPath>
-    <text x="86" y="178" clip-path="url(#type1)" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, 'Courier New', monospace" font-size="19" fill="#e6edf3">bots, scrapers e painéis que alguém usa</text>
+    <text x="86" y="178" clip-path="url(#type1)" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, 'Courier New', monospace" font-size="19" fill="#e6edf3">ferramentas para problemas reais</text>
     <rect y="161" width="10" height="21" fill="#5eead4" opacity="0">
-      <animate attributeName="x" dur="13.5s" repeatCount="indefinite" keyTimes="0.0000;0.3333;0.4667;0.6167;0.6500;1.0000" values="86.0;86.0;534.6;534.6;86.0;86.0"/>
+      <animate attributeName="x" dur="13.5s" repeatCount="indefinite" keyTimes="0.0000;0.3333;0.4667;0.6167;0.6500;1.0000" values="86.0;86.0;454.8;454.8;86.0;86.0"/>
       <animate attributeName="opacity" dur="13.5s" repeatCount="indefinite" keyTimes="0.0000;0.3333;0.4667;0.6167;0.6500;1.0000" values="0;1;1;1;0;0" calcMode="discrete"/>
     </rect>
     <clipPath id="type2"><rect x="86" y="156" height="30" width="0">
-      <animate attributeName="width" dur="13.5s" repeatCount="indefinite" keyTimes="0.0000;0.6667;0.8000;0.9500;0.9833;1.0000" values="0.0;0.0;494.2;494.2;0.0;0.0" calcMode="linear"/>
+      <animate attributeName="width" dur="13.5s" repeatCount="indefinite" keyTimes="0.0000;0.6667;0.8000;0.9500;0.9833;1.0000" values="0.0;0.0;346.0;346.0;0.0;0.0" calcMode="linear"/>
     </rect></clipPath>
-    <text x="86" y="178" clip-path="url(#type2)" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, 'Courier New', monospace" font-size="19" fill="#e6edf3">agora: Graduo, gestão para academias de BJJ</text>
+    <text x="86" y="178" clip-path="url(#type2)" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, 'Courier New', monospace" font-size="19" fill="#e6edf3">aberto a compartilhar e ajudar</text>
     <rect y="161" width="10" height="21" fill="#5eead4" opacity="0">
-      <animate attributeName="x" dur="13.5s" repeatCount="indefinite" keyTimes="0.0000;0.6667;0.8000;0.9500;0.9833;1.0000" values="86.0;86.0;580.2;580.2;86.0;86.0"/>
+      <animate attributeName="x" dur="13.5s" repeatCount="indefinite" keyTimes="0.0000;0.6667;0.8000;0.9500;0.9833;1.0000" values="86.0;86.0;432.0;432.0;86.0;86.0"/>
       <animate attributeName="opacity" dur="13.5s" repeatCount="indefinite" keyTimes="0.0000;0.6667;0.8000;0.9500;0.9833;1.0000" values="0;1;1;1;0;0" calcMode="discrete"/>
     </rect>
   </g>
