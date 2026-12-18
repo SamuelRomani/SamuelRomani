@@ -12,7 +12,7 @@ Os projetos que mais curto são os que alguém usa de verdade. O [Plantão de Ed
 ## O que estou construindo
 
 <p>
-  <a href="https://bjj-sistema.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-graduo-dark.svg"><img src="assets/project-graduo-light.svg" alt="Graduo" width="400"></picture></a>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-graduo-dark.svg"><img src="assets/project-graduo-light.svg" alt="Graduo" width="400"></picture>
   <a href="https://samuelromani.github.io/plantao-de-editais/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-plantao-de-editais-dark.svg"><img src="assets/project-plantao-de-editais-light.svg" alt="Plantão de Editais" width="400"></picture></a>
 </p>
 <p>
